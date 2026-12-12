@@ -111,6 +111,8 @@ That user now sees the **Admin Dashboard** button on their profile. Nobody can a
 
 ---
 
-
+## Authors
+- Khushi Patel
+- Anaya Doneriya
 
 
